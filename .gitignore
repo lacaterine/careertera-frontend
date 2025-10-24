@@ -1,0 +1,52 @@
+# ========================
+# ✅ Ignorar dependencias
+# ========================
+node_modules/
+
+# ========================
+# ✅ Builds / Output
+# ========================
+dist/
+build/
+
+# ========================
+# ✅ Variables sensibles
+# ========================
+.env
+.env.*.local
+
+# ========================
+# ✅ Archivos temporales y logs
+# ========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# ✅ VSCode (solo si son ajustes locales)
+# ========================
+.vscode/
+*.code-workspace
+
+# ========================
+# ✅ TypeScript Metadata
+# ========================
+*.tsbuildinfo
+
+# ========================
+# ✅ Archivos del sistema (especialmente en Mac)
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# ✅ Git
+# ========================
+.git/
+
+# ========================
+# ✅ Otros temporales
+# ========================
+*.swp
+*.swo
